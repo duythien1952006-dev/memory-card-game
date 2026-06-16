@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập - Memory Game</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: #1e293b;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+            text-align: center;
+        }
+        h1 {
+            font-size: 32px;
+            background: linear-gradient(135deg, #f7971e, #ffd200);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #94a3b8;
+            margin-bottom: 30px;
+        }
+        .info {
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+        .info p {
+            font-size: 18px;
+            padding: 6px 0;
+        }
+        .info .label {
+            color: #94a3b8;
+        }
+        .info .value {
+            color: #fcd34d;
+            font-weight: 700;
+        }
+        .screenshot {
+            margin: 30px 0;
+        }
+        .screenshot img {
+            max-width: 100%;
+            border-radius: 12px;
+            border: 2px solid #334155;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+        }
+        .screenshot p {
+            margin-top: 10px;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+        .btn-game {
+            display: inline-block;
+            background: linear-gradient(135deg, #f7971e, #ffd200);
+            color: #0f172a;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 20px;
+            padding: 14px 40px;
+            border-radius: 50px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+        }
+        .btn-game:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 30px rgba(255, 215, 0, 0.5);
+        }
+        .footer {
+            margin-top: 30px;
+            color: #475569;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🧠 Bài tập 19</h1>
+        <p class="subtitle">Memory Card Flip Game - Game ghép đôi thẻ</p>
+
+        <!-- Thông tin cá nhân -->
+        <div class="info">
+            <p><span class="label">👤 Họ và tên:</span> <span class="value">[Họ tên của bạn]</span></p>
+            <p><span class="label">🎓 Mã số sinh viên:</span> <span class="value">[Mã số sinh viên]</span></p>
+            <p><span class="label">📚 Lớp:</span> <span class="value">[Tên lớp của bạn]</span></p>
+        </div>
+
+        <!-- Hình ảnh kết quả Bài tập 18 (Trắc nghiệm) -->
+        <div class="screenshot">
+            <p>📸 Kết quả Bài tập 18 - Trắc nghiệm:</p>
+            <img src="baitap18_result.png" alt="Kết quả bài tập 18" onerror="this.style.display='none'">
+            <p><em>(Chèn ảnh chụp màn hình kết quả bài tập 18 của bạn)</em></p>
+        </div>
+
+        <!-- Link đến game -->
+        <a href="baitap19.html" class="btn-game">🎮 Chơi game ngay</a>
+
+        <div class="footer">
+            © 2025 - Bài tập môn học
+        </div>
+    </div>
+
+</body>
+</html>
